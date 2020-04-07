@@ -24,7 +24,29 @@ DOMAIN-KEYWORD,google,DIRECT
 GEOIP,US,DIRECT
 IP-CIDR,192.168.0.0/16,DIRECT
 FINAL,ProxyB
-DOMAIN，DOMAIN-SUFFIX和DOMAIN-KEYWORD 
 
 ```
-是基于域的规则。IP-CIDR和GEOIP是基于IP的规则。
+
+DOMAIN，DOMAIN-SUFFIX和DOMAIN-KEYWORD是基于域的规则。IP-CIDR和GEOIP是基于IP的规则。
+
+## 基于域的规则
+
+有3种基于域的规则类型。
+
+### 域
+`
+DOMAIN,www.apple.com,Proxy
+`
+如果请求的域完全匹配，则规则匹配。
+
+### 域后缀
+`
+DOMAIN-SUFFIX,apple.com,Proxy
+`
+如果请求的域匹配后缀，则规则匹配。例如： 'google.com'匹配'www.google.com'， 'mail.google.com'和'google.com'，但并没有匹配'content-google.com'。
+
+### 域关键字
+`
+DOMAIN-KEYWORD,google,Proxy
+`
+如果请求的域包含关键字，则规则匹配。
