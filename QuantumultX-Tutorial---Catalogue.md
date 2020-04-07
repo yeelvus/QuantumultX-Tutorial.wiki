@@ -17,11 +17,12 @@ https://manual.nssurge.com/rule.html
 Surge支持6种不同类型的规则：DOMAIN，DOMAIN-SUFFIX，DOMAIN-KEYWORD，GEOIP，IP-CIDR或FINAL。代理策略必须以一种策略名称命名，包括“代理”，“策略组”，“直接”或“拒绝”。规则必须以FINAL规则结尾以定义默认行为。
 
 例：
-
-[Rule]
+```[Rule]
 DOMAIN-SUFFIX,company.com,ProxyA
 DOMAIN-KEYWORD,google,DIRECT
 GEOIP,US,DIRECT
 IP-CIDR,192.168.0.0/16,DIRECT
 FINAL,ProxyB
-DOMAIN，DOMAIN-SUFFIX和DOMAIN-KEYWORD是基于域的规则。IP-CIDR和GEOIP是基于IP的规则。
+DOMAIN，DOMAIN-SUFFIX和DOMAIN-KEYWORD ```
+
+是基于域的规则。IP-CIDR和GEOIP是基于IP的规则。
