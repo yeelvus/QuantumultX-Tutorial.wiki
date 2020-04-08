@@ -1,16 +1,18 @@
 Welcome to the QuantumultX-Tutorial wiki!
 
-## 思维导图-预览链接🔗
+# 思维导图-预览链接🔗
 
-预览链接 
+- 预览链接 
 
-https://github.com/WyattIsaac/QuantumultX-Tutorial/blob/master/Quantumult%20X-思维导图.mindnode/QuickLook/Preview.jpg
+  https://github.com/WyattIsaac/QuantumultX-Tutorial/blob/master/Quantumult%20X-思维导图.mindnode/QuickLook/Preview.jpg
 
-# sugar教程
+# sugar官方教程
 
-https://manual.nssurge.com/rule.html
+- 有助于理解一些问题
 
-组成
+  https://manual.nssurge.com/rule.html
+
+## 组成
 
 每个规则由3部分组成：规则类型，流量匹配器（FINAL规则除外）和代理策略：TYPE，VALUE，POLICY示例：DOMAIN-SUFFIX，apple.com，DIRECT IP-CIDR，192.168.0.0 / 16，代理A
 
